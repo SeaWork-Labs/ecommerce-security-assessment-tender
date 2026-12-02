@@ -1,0 +1,23 @@
+version: 1.0.0
+display_name: 电子商务系统等保测评招投标商机
+display_name_en: E-Commerce Security Assessment Tender Opportunities
+short_description: 电子商务系统等保测评商机检索与原文核验
+description: 查询电子商务系统网络安全等级保护测评招投标线索，区分等保测评、综合安全服务及其他采购，按需核验系统范围与原文。
+default_prompt: 使用 $ecommerce-security-assessment-tender 查询电子商务系统等保测评招投标商机，说明筛选依据与待核验事项。
+examples_zh:
+- 查询近30天电子商务系统等保测评招投标商机，先展示第一页并说明待核验事项。
+- 核验我提供的电商系统等保测评公告，整理测评对象、等级、服务范围、资格和期限。
+- 分析电子商务系统等保测评招中标情况，说明样本范围及金额口径。
+examples_en:
+- Find recent tender opportunities for e-commerce system security protection level
+  assessments, starting with page one and noting unverified details.
+- Review my e-commerce security assessment notice for assessed systems, protection
+  levels, scope, eligibility and timing.
+- Analyze e-commerce security protection level assessment tenders and awards, explaining
+  sample coverage and amount definitions.
+interface:
+  display_name: 电子商务系统等保测评招投标商机
+  short_description: 电子商务系统等保测评商机检索与原文核验
+  icon_small: ./assets/icon.png
+  icon_large: ./assets/icon.svg
+  default_prompt: 使用 $ecommerce-security-assessment-tender 查询电子商务系统等保测评招投标商机，说明筛选依据与待核验事项。
